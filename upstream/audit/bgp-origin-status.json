@@ -6,7 +6,7 @@
     "rir_only_asns_seen": 22,
     "rir_only_prefixes": 173
   },
-  "generated_at": "2026-12-04T22:54:58+00:00",
+  "generated_at": "2026-12-05T22:33:49+00:00",
   "mode": "fully-automated-bgp-origin-audit",
   "refreshed": true,
   "schema_version": 1,
