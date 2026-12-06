@@ -1,19 +1,19 @@
 {
   "counts": {
-    "main_asns_seen": 579,
-    "main_prefixes": 72005,
-    "rir_only_asns_seen": 22,
-    "rir_only_prefixes": 173
+    "main_asns_seen": 580,
+    "main_prefixes": 71993,
+    "rir_only_asns_seen": 21,
+    "rir_only_prefixes": 145
   },
-  "generated_at": "2026-12-05T22:33:49+00:00",
+  "generated_at": "2026-12-06T22:33:50+00:00",
   "mode": "fully-automated-bgp-origin-audit",
   "promotion_policy": {
     "bgp_origin_outputs": "automatic audit only",
     "human_review_required": false,
     "strict_rules": "main source pipeline only"
   },
-  "records_seen": 1175233,
+  "records_seen": 1175735,
   "schema_version": 1,
-  "source_sha256": "14d0450a6fe87ecdb455e88c0ece5254cc0efd7a1af07382172c5e6cbfad634f",
-  "source_url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/12/routeviews-rv2-20261203-2000.pfx2as.gz"
+  "source_sha256": "89e0393de6b33ac53491fd2c6e510c986d77e3118912755503378c5f9ebc3e80",
+  "source_url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/12/routeviews-rv2-20261205-1200.pfx2as.gz"
 }
