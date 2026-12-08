@@ -4,8 +4,8 @@ This report is generated without manual review. High-risk data is kept in audit 
 
 ## RIR CN registry audit
 
-- RIR sources refreshed: 4
-- RIR sources failed: 1
+- RIR sources refreshed: 5
+- RIR sources failed: 0
 - Global RIR CN IPv4 networks: 5517
 - Global RIR CN IPv6 networks: 2038
 - Global RIR CN ASNs: 6631
@@ -15,8 +15,4 @@ This report is generated without manual review. High-risk data is kept in audit 
 - IPv4 missing ratio: 0.000159
 - IPv6 missing ratio: 0.001108
 - ASN overlap: 5217 / 6631
-
-## Source failures
-
-- afrinic: all mirrors failed: https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest: failed to download https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest after 3 attempts
 
