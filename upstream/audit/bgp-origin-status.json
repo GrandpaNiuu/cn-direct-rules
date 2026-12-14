@@ -2,14 +2,14 @@
   "action": "updated BGP audit snapshots",
   "counts": {
     "main_asns_seen": 582,
-    "main_prefixes": 72425,
-    "rir_only_asns_seen": 22,
-    "rir_only_prefixes": 144
+    "main_prefixes": 72431,
+    "rir_only_asns_seen": 23,
+    "rir_only_prefixes": 173
   },
-  "generated_at": "2026-12-13T06:11:06+00:00",
+  "generated_at": "2026-12-14T06:00:29+00:00",
   "mode": "fully-automated-bgp-origin-audit",
   "refreshed": true,
   "schema_version": 1,
-  "source_sha256": "25d984d77a6b84a1ffcbaf0b4998271c5818d7e1e6ede92d2fbaa2f38e9eb0bc",
-  "source_url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/12/routeviews-rv2-20261211-1200.pfx2as.gz"
+  "source_sha256": "64a7059518394ddb6800cf849c83b3fa55a1b45b6a2450c4ee4197d666769fa9",
+  "source_url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/12/routeviews-rv2-20261212-1200.pfx2as.gz"
 }
