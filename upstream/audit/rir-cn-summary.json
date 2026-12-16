@@ -1482,7 +1482,7 @@
   "failures": {
     "afrinic": "all mirrors failed: https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest: failed to download https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest after 3 attempts"
   },
-  "generated_at": "2026-12-16T07:35:35+00:00",
+  "generated_at": "2026-12-16T22:52:14+00:00",
   "mode": "fully-automated-audit",
   "promotion_policy": {
     "audit_outputs": "automatic",
@@ -1498,7 +1498,7 @@
         "ipv6": 2019
       },
       "serial_date": "unknown",
-      "sha256": "dbf5e0c0aa8cab323262b05e2c001950f0d7f0c2578833e576a7f449358c7daf",
+      "sha256": "94f2c4b04fbf69e7534a28dbf9e0f57bb8dbe124c31d021e6f03af6ea342a461",
       "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest"
     },
     "arin": {
@@ -1508,7 +1508,7 @@
         "ipv6": 1
       },
       "serial_date": "unknown",
-      "sha256": "b181ccdda5f7b7317c0cae25e98d23a4c8f1bf006507c497e37da1e766a8ab02",
+      "sha256": "ed559b1737ddd66d88edb2b174a49aca8c04f7934cfcf0a2a42a7c8c0c788ae3",
       "url": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest"
     },
     "lacnic": {
