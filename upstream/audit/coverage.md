@@ -8,13 +8,13 @@ This report is generated without manual review. High-risk data is kept in audit 
 - RIR sources failed: 1
 - Global RIR CN IPv4 networks: 5515
 - Global RIR CN IPv6 networks: 2035
-- Global RIR CN ASNs: 6629
+- Global RIR CN ASNs: 6630
 
 ## Main-rule coverage against RIR registry
 
 - IPv4 missing ratio: 0.000159
-- IPv6 missing ratio: 0.001109
-- ASN overlap: 5214 / 6629
+- IPv6 missing ratio: 0.295561
+- ASN overlap: 5214 / 6630
 
 ## Source failures
 
