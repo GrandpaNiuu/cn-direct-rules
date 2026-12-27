@@ -1483,7 +1483,7 @@
     }
   },
   "failures": {},
-  "generated_at": "2026-12-26T19:48:28+00:00",
+  "generated_at": "2026-12-27T20:16:01+00:00",
   "mode": "fully-automated-audit",
   "promotion_policy": {
     "audit_outputs": "automatic",
@@ -1498,8 +1498,8 @@
         "ipv4": 0,
         "ipv6": 0
       },
-      "serial_date": "20261226",
-      "sha256": "7e8a7933c7a6048d90d8938a25d40fdbcbdb39cf1766484949912ee47cdb8a1e",
+      "serial_date": "20261227",
+      "sha256": "4450218099a436331123cf36c196a3b451bd25372b377cc8960f608fdb2e87ec",
       "url": "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest"
     },
     "apnic": {
@@ -1509,7 +1509,7 @@
         "ipv6": 2016
       },
       "serial_date": "unknown",
-      "sha256": "db25a5df6668db989e4ebebefb565de5573263cb5e231cd8bb7ea9ec5b02199d",
+      "sha256": "6a407a7856a105731c8482cd1cc61725071262446bc69e1088739a6a06b87b6d",
       "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest"
     },
     "arin": {
@@ -1519,7 +1519,7 @@
         "ipv6": 1
       },
       "serial_date": "unknown",
-      "sha256": "0b66dbc74ec11516d8bc91f7a849daff41f8010658cfb94ee084c998b13cadce",
+      "sha256": "7f9e859c8ec4736aaf2958b49f333538ac3babe35933bdc12e5620ef15a3aab2",
       "url": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest"
     },
     "lacnic": {
@@ -1529,7 +1529,7 @@
         "ipv6": 0
       },
       "serial_date": "unknown",
-      "sha256": "41b903a0c3e395e54163dce017e5fe00fceaf20ec2ecd582e13c7051b729f4ad",
+      "sha256": "3bfe6bdd4236cfe56cf2a1cb12808304ffd862be78c95f19404494b77ba59e9e",
       "url": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest"
     },
     "ripencc": {
@@ -1539,7 +1539,7 @@
         "ipv6": 18
       },
       "serial_date": "unknown",
-      "sha256": "2922a074284de3ea0f5588f87b283b6e767c957b180941164f3b145cd88abe9b",
+      "sha256": "ffd903a3214c25fd3c5fb9dc1b125547cda636fae3ae96b9d1bd60147d54049e",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest"
     }
   }
