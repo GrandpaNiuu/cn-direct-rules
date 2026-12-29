@@ -1,11 +1,11 @@
 {
   "asn_diff": {
     "counts": {
-      "intersection": 5214,
+      "intersection": 5213,
       "main": 5243,
-      "only_in_main": 29,
-      "only_in_rir": 1419,
-      "rir": 6633
+      "only_in_main": 30,
+      "only_in_rir": 1421,
+      "rir": 6634
     },
     "only_in_main": [
       10099,
@@ -35,6 +35,7 @@
       154315,
       198184,
       203643,
+      214759,
       214848,
       215507
     ],
@@ -1420,6 +1421,8 @@
       215995,
       216256,
       216276,
+      217679,
+      217688,
       217694,
       217728,
       217739,
@@ -1464,11 +1467,11 @@
     "main_asns": 5243,
     "main_ipv4": 5784,
     "main_ipv6": 2251,
-    "rir_asns": 6633,
+    "rir_asns": 6634,
     "rir_ipv4": 5515,
-    "rir_ipv6": 2035,
-    "sources_failed": 0,
-    "sources_refreshed": 5
+    "rir_ipv6": 2034,
+    "sources_failed": 1,
+    "sources_refreshed": 4
   },
   "coverage": {
     "ipv4": {
@@ -1477,13 +1480,15 @@
       "registered_addresses": 342984704
     },
     "ipv6": {
-      "missing_addresses": 2277654217722881280263442279694336,
-      "missing_ratio": 0.295560823316473,
-      "registered_addresses": 7706211507213435229908966970490880
+      "missing_addresses": 2277654216513955460648813104988160,
+      "missing_ratio": 0.29556082320596283,
+      "registered_addresses": 7706211506004509410294337795784704
     }
   },
-  "failures": {},
-  "generated_at": "2026-12-27T20:16:01+00:00",
+  "failures": {
+    "afrinic": "all mirrors failed: https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest: failed to download https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest after 3 attempts"
+  },
+  "generated_at": "2026-12-29T00:23:23+00:00",
   "mode": "fully-automated-audit",
   "promotion_policy": {
     "audit_outputs": "automatic",
@@ -1492,16 +1497,6 @@
   },
   "schema_version": 1,
   "sources": {
-    "afrinic": {
-      "counts": {
-        "asns": 0,
-        "ipv4": 0,
-        "ipv6": 0
-      },
-      "serial_date": "20261227",
-      "sha256": "4450218099a436331123cf36c196a3b451bd25372b377cc8960f608fdb2e87ec",
-      "url": "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest"
-    },
     "apnic": {
       "counts": {
         "asns": 6398,
@@ -1509,7 +1504,7 @@
         "ipv6": 2016
       },
       "serial_date": "unknown",
-      "sha256": "6a407a7856a105731c8482cd1cc61725071262446bc69e1088739a6a06b87b6d",
+      "sha256": "5c0d4afe9ca8e122480162196febe55339e7de413ed44c64cd5079d0c4031691",
       "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest"
     },
     "arin": {
@@ -1519,7 +1514,7 @@
         "ipv6": 1
       },
       "serial_date": "unknown",
-      "sha256": "7f9e859c8ec4736aaf2958b49f333538ac3babe35933bdc12e5620ef15a3aab2",
+      "sha256": "42c2994303a9e96c5f2d9d0449cd5e30ae68cffba7478591e14521d82bc78ef1",
       "url": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest"
     },
     "lacnic": {
@@ -1529,17 +1524,17 @@
         "ipv6": 0
       },
       "serial_date": "unknown",
-      "sha256": "3bfe6bdd4236cfe56cf2a1cb12808304ffd862be78c95f19404494b77ba59e9e",
+      "sha256": "485b135f3d74c2682d3edf8a1def7bef6f2d1dad40a34fcdce7f10a6055bec72",
       "url": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest"
     },
     "ripencc": {
       "counts": {
-        "asns": 234,
+        "asns": 235,
         "ipv4": 17,
-        "ipv6": 18
+        "ipv6": 17
       },
       "serial_date": "unknown",
-      "sha256": "ffd903a3214c25fd3c5fb9dc1b125547cda636fae3ae96b9d1bd60147d54049e",
+      "sha256": "9d4144c54251439cc6d2b4fe5ed9257729558d902fbba530f3ecb9da6d0099f9",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest"
     }
   }
